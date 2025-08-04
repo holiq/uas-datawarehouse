@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Version="29" AppVersion="5.9.5.8" ReadKey="readkey.z+XZO2MdNXE=.T/6RrLD2Lil9awwIPdA1oQ==.wcHco7C/sS1gn+5IMS5d2NOsklovz0nhNpYl1QS+WmTCfHZLa7rfwYbCRVfU4GRIHvJOOLp/NwfXMOoz+Sre4qDgmv2PtHvPytEQfkHpvx0=.WGtfkTrQZPvpmu8VoHKBV2pkorJqjq+Z4j0M98tlzKg=." WriteKeyPublic="BgIAAACkAABSU0ExAAgAAAEAAQAdIVNsoTXZ/zJ6dgTkXmLTe/O9qfBjEVVsvRDDmCYkBl56BgT1Q2wpg+Q/v2tDU56QHaZd8bi2/9EPs1HLXdOpyEDW4AphOHcMf3sTZGzhILVCGY3K58g45mzLgBr/XH9DYsRQYTSWJkW/Jhajp7ENQ6GwRf1kMhu87LSGttsep7Wf7sdo7nbrFlCRl1iAsFIT6L8IB3ELOGE9dVviZg+1xKbpcuQbnJ/UyFzS8ET12yF/TeAJZ41i7woo/VCN1BI6UrkMrrFHWrOQgAwKbndGCrDbpON0oh/3Mih+W93yQv/ip7Yx858k6cDE9ciAWkR0g2MFf7/hHX2HxudoeVa+" StartModuleName="Main" EditedBy="MAXIMUS\holiq" LastEdited="2025-08-04T12:30:38.0197469Z" ComplexityLevel="Beginner" Signature="rnTCrraymApYw8oiuiImW9Fz0JFIeZKkXbgyy58X1wo=">
+  <Modules>
+    <Module Name="Main" AutoRun="false" SelectedGroupName="Group 1">
+      <Groups>
+        <Group Name="Group 1">
+          <Tables>
+            <Table Name="uas_datawarehouse.dim_product 1" Left="584" Top="16" Width="500" Height="204" IsMinimized="false" ActiveActionIndex="0" ViewMode="Table">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <MetaColumns>
+                    <MetaColumn OriginalName="created_at" />
+                  </MetaColumns>
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="uas dbw" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.dim_product" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="product_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="product_sku" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="product_name" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="category" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="created_at" ColumnType="DateTime" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="product_key" IsExpression="false" DataType="Number" />
+                        <Item Name="product_sku" IsExpression="false" DataType="Text" />
+                        <Item Name="product_name" IsExpression="false" DataType="Text" />
+                        <Item Name="category" IsExpression="false" DataType="Text" />
+                        <Item Name="created_at" IsExpression="false" DataType="DateTime" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters" />
+            </Table>
+            <Table Name="uas_datawarehouse.dim_sales_rep 1" Left="595" Top="685" Width="500" Height="239" IsMinimized="false" ActiveActionIndex="0" ViewMode="Table">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <MetaColumns>
+                    <MetaColumn OriginalName="created_at" />
+                  </MetaColumns>
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="uas dbw" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.dim_sales_rep" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="sales_rep_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="sales_rep_code" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="rep_name" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="team" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="created_at" ColumnType="DateTime" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="sales_rep_key" IsExpression="false" DataType="Number" />
+                        <Item Name="sales_rep_code" IsExpression="false" DataType="Text" />
+                        <Item Name="rep_name" IsExpression="false" DataType="Text" />
+                        <Item Name="team" IsExpression="false" DataType="Text" />
+                        <Item Name="created_at" IsExpression="false" DataType="DateTime" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters" />
+            </Table>
+            <Table Name="uas_datawarehouse.dim_store 1" Left="597" Top="257" Width="500" Height="220" IsMinimized="false" ActiveActionIndex="0" ViewMode="Table">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <MetaColumns>
+                    <MetaColumn OriginalName="created_at" />
+                  </MetaColumns>
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="uas dbw" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.dim_store" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="store_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="store_code" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="store_name" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="region" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="created_at" ColumnType="DateTime" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="store_key" IsExpression="false" DataType="Number" />
+                        <Item Name="store_code" IsExpression="false" DataType="Text" />
+                        <Item Name="store_name" IsExpression="false" DataType="Text" />
+                        <Item Name="region" IsExpression="false" DataType="Text" />
+                        <Item Name="created_at" IsExpression="false" DataType="DateTime" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters" />
+            </Table>
+            <Table Name="uas_datawarehouse.fact_sales 1" Left="22" Top="15" Width="500" Height="304" IsMinimized="false" ActiveActionIndex="4" ActiveAnalysisObjectName="Chart 1" ViewMode="Chart">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="datawarehouse" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.fact_sales" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="sales_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="order_id" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="date_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="customer_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="product_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="store_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="sales_rep_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="quantity" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="unit_price" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="discount_percent" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="tax_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="total_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="currency" ColumnType="Text" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="sales_key" IsExpression="false" DataType="Number" />
+                        <Item Name="order_id" IsExpression="false" DataType="Text" />
+                        <Item Name="date_key" IsExpression="false" DataType="Number" />
+                        <Item Name="customer_key" IsExpression="false" DataType="Number" />
+                        <Item Name="product_key" IsExpression="false" DataType="Number" />
+                        <Item Name="store_key" IsExpression="false" DataType="Number" />
+                        <Item Name="sales_rep_key" IsExpression="false" DataType="Number" />
+                        <Item Name="quantity" IsExpression="false" DataType="Number" />
+                        <Item Name="unit_price" IsExpression="false" DataType="Number" />
+                        <Item Name="discount_percent" IsExpression="false" DataType="Number" />
+                        <Item Name="tax_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="total_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="currency" IsExpression="false" DataType="Text" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+                <LookupAction LookupTableName="uas_datawarehouse.dim_product 1" SecondTableExists="true" ColumnName="product_key" LookupColumnName="product_key" ReturnColumnName="category" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <LookupAction LookupTableName="uas_datawarehouse.dim_product 1" SecondTableExists="true" ColumnName="product_key" LookupColumnName="product_key" ReturnColumnName="product_name" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <SelectionFilterAction ColumnName="category" RemoveSelectedValues="false">
+                  <Cells>
+                    <C T="s" V="Electronics" />
+                  </Cells>
+                </SelectionFilterAction>
+                <AggregateAction>
+                  <AggregateColumns>
+                    <AggregateColumn ColumnName="total_amount" Aggregation="Sum" />
+                  </AggregateColumns>
+                  <GroupColumns>
+                    <Item>product_name</Item>
+                  </GroupColumns>
+                </AggregateAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters">
+                <AnalysisObjects>
+                  <AnalysisChart Name="Chart 1" Style="Horizontal" BarCompositionType="Neighbors" YAxisIncludes0="true" AutoScroll="true" MinPointDistance="3" IsLegendExpanded="true">
+                    <Series>
+                      <Series ColumnName="total_amount" Color="#FFADE6A4" Style="Bar" Aggregation="Sum" Size="Medium" />
+                    </Series>
+                    <Categories>
+                      <Category SortType="Values" SortOrder="Ascending">
+                        <ColumnNames>
+                          <Item>product_name</Item>
+                        </ColumnNames>
+                      </Category>
+                    </Categories>
+                  </AnalysisChart>
+                </AnalysisObjects>
+              </AnalysisView>
+            </Table>
+            <Table Name="uas_datawarehouse.fact_sales 2" Left="19" Top="332" Width="500" Height="320" IsMinimized="false" ActiveActionIndex="4" ActiveAnalysisObjectName="Chart 1" ViewMode="Chart">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="uas dbw" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.fact_sales" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="sales_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="order_id" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="date_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="customer_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="product_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="store_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="sales_rep_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="quantity" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="unit_price" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="discount_percent" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="tax_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="total_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="currency" ColumnType="Text" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="sales_key" IsExpression="false" DataType="Number" />
+                        <Item Name="order_id" IsExpression="false" DataType="Text" />
+                        <Item Name="date_key" IsExpression="false" DataType="Number" />
+                        <Item Name="customer_key" IsExpression="false" DataType="Number" />
+                        <Item Name="product_key" IsExpression="false" DataType="Number" />
+                        <Item Name="store_key" IsExpression="false" DataType="Number" />
+                        <Item Name="sales_rep_key" IsExpression="false" DataType="Number" />
+                        <Item Name="quantity" IsExpression="false" DataType="Number" />
+                        <Item Name="unit_price" IsExpression="false" DataType="Number" />
+                        <Item Name="discount_percent" IsExpression="false" DataType="Number" />
+                        <Item Name="tax_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="total_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="currency" IsExpression="false" DataType="Text" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+                <LookupAction LookupTableName="uas_datawarehouse.dim_store 1" SecondTableExists="true" ColumnName="store_key" LookupColumnName="store_key" ReturnColumnName="store_name" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <LookupAction LookupTableName="uas_datawarehouse.dim_store 1" SecondTableExists="true" ColumnName="store_key" LookupColumnName="store_key" ReturnColumnName="region" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <SelectionFilterAction ColumnName="region" RemoveSelectedValues="false">
+                  <Cells>
+                    <C T="s" V="North" />
+                  </Cells>
+                </SelectionFilterAction>
+                <AggregateAction>
+                  <AggregateColumns>
+                    <AggregateColumn ColumnName="total_amount" Aggregation="Sum" />
+                  </AggregateColumns>
+                  <GroupColumns>
+                    <Item>store_name</Item>
+                  </GroupColumns>
+                </AggregateAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters">
+                <AnalysisObjects>
+                  <AnalysisChart Name="Chart 1" Style="Horizontal" BarCompositionType="Neighbors" YAxisIncludes0="true" AutoScroll="true" MinPointDistance="3" IsLegendExpanded="true">
+                    <Series>
+                      <Series ColumnName="total_amount" Color="#FFADE6A4" Style="Bar" Aggregation="Sum" Size="Medium" />
+                    </Series>
+                    <Categories>
+                      <Category SortType="Values" SortOrder="Ascending">
+                        <ColumnNames>
+                          <Item>store_name</Item>
+                        </ColumnNames>
+                      </Category>
+                    </Categories>
+                  </AnalysisChart>
+                </AnalysisObjects>
+              </AnalysisView>
+            </Table>
+            <Table Name="uas_datawarehouse.fact_sales 3" Left="25" Top="674" Width="500" Height="321" IsMinimized="false" ActiveActionIndex="3" ActiveAnalysisObjectName="Chart 1" ViewMode="Chart">
+              <Actions>
+                <ImportSqlAction QueryLocationType="VisualEditor">
+                  <Query Version="7" AppVersion="5.9.5.8" QueryType="QueryBuilder" UseEmbeddedParameters="false" WindowWidth="1070" WindowHeight="600" QueryBuilderObjectsAreaWidth="255" QueryBuilderFiltersAreaHeight="250">
+                    <DataConnectorDefinition IsShared="true" Type="List" Name="uas dbw" />
+                    <QueryModel WhereConditionType="ConditionBuilder" HavingConditionType="ConditionBuilder" SelectAllRows="true" UseDistinct="false" AutoPreview="true" PreviewRows="100" PreFilterColumnValues="true">
+                      <TableName Value="uas_datawarehouse.fact_sales" Type="List" />
+                      <SelectItems>
+                        <SqlSelectItem Type="Column" Name="sales_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="order_id" ColumnType="Text" />
+                        <SqlSelectItem Type="Column" Name="date_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="customer_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="product_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="store_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="sales_rep_key" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="quantity" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="unit_price" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="discount_percent" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="tax_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="total_amount" ColumnType="Number" />
+                        <SqlSelectItem Type="Column" Name="currency" ColumnType="Text" />
+                      </SelectItems>
+                      <Expressions />
+                      <WhereConditionTree />
+                      <HavingConditionTree />
+                      <KnownDataTypes>
+                        <Item Name="sales_key" IsExpression="false" DataType="Number" />
+                        <Item Name="order_id" IsExpression="false" DataType="Text" />
+                        <Item Name="date_key" IsExpression="false" DataType="Number" />
+                        <Item Name="customer_key" IsExpression="false" DataType="Number" />
+                        <Item Name="product_key" IsExpression="false" DataType="Number" />
+                        <Item Name="store_key" IsExpression="false" DataType="Number" />
+                        <Item Name="sales_rep_key" IsExpression="false" DataType="Number" />
+                        <Item Name="quantity" IsExpression="false" DataType="Number" />
+                        <Item Name="unit_price" IsExpression="false" DataType="Number" />
+                        <Item Name="discount_percent" IsExpression="false" DataType="Number" />
+                        <Item Name="tax_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="total_amount" IsExpression="false" DataType="Number" />
+                        <Item Name="currency" IsExpression="false" DataType="Text" />
+                      </KnownDataTypes>
+                    </QueryModel>
+                    <Parameters />
+                  </Query>
+                </ImportSqlAction>
+                <LookupAction LookupTableName="uas_datawarehouse.dim_sales_rep 1" SecondTableExists="true" ColumnName="sales_rep_key" LookupColumnName="sales_rep_key" ReturnColumnName="rep_name" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <LookupAction LookupTableName="uas_datawarehouse.dim_sales_rep 1" SecondTableExists="true" ColumnName="sales_rep_key" LookupColumnName="sales_rep_key" ReturnColumnName="team" CreateNewColumn="true" ValueNotFoundOption="KeepOriginal" />
+                <SelectionFilterAction ColumnName="team" RemoveSelectedValues="false">
+                  <Cells>
+                    <C T="s" V="A" />
+                  </Cells>
+                </SelectionFilterAction>
+                <AggregateAction>
+                  <AggregateColumns>
+                    <AggregateColumn ColumnName="total_amount" Aggregation="Sum" />
+                  </AggregateColumns>
+                  <GroupColumns>
+                    <Item>rep_name</Item>
+                  </GroupColumns>
+                </AggregateAction>
+              </Actions>
+              <AnalysisView Version="2" AppVersion="5.9.5.8" LayoutMode="Filters">
+                <AnalysisObjects>
+                  <AnalysisChart Name="Chart 1" Style="Horizontal" BarCompositionType="Neighbors" YAxisIncludes0="true" AutoScroll="true" MinPointDistance="3" IsLegendExpanded="true">
+                    <Series>
+                      <Series ColumnName="total_amount" Color="#FFADE6A4" Style="Bar" Aggregation="Sum" Size="Medium" />
+                    </Series>
+                    <Categories>
+                      <Category SortType="Values" SortOrder="Ascending">
+                        <ColumnNames>
+                          <Item>rep_name</Item>
+                        </ColumnNames>
+                      </Category>
+                    </Categories>
+                  </AnalysisChart>
+                </AnalysisObjects>
+              </AnalysisView>
+            </Table>
+          </Tables>
+        </Group>
+      </Groups>
+      <Parameters />
+      <Report UseCustomFileNameForPdfExport="false" ShowPageBorders="true">
+        <Pages>
+          <Page Name="Page 1" IncludeInReport="true">
+            <ReportObjects />
+          </Page>
+        </Pages>
+        <PageSetup Orientation="Landscape" Margin="Narrow" Size="Letter" />
+      </Report>
+    </Module>
+  </Modules>
+  <ProtectedDataConnectors />
+  <Resources />
+</Project>
